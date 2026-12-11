@@ -6,6 +6,8 @@ This is an educational portfolio project. It is **not production-ready** and doe
 
 **Author:** Mahmoud Quweider
 
+**[View Interactive Executive Report](https://mahmoud-qwaider.github.io/CampaignIQ/)**
+
 ## Key Result
 
 On a chronological test set of 6,179 historical records, selecting the top 1,235 records (about 20%) by model score gave a **47.29%** response rate, compared with **38.45%** expected from random selection of the same size. That is approximately **109 additional historical positive outcomes** within the same selection budget.
@@ -98,7 +100,7 @@ Other limitations:
 
 ## Reports
 
-- [Interactive HTML brief](docs/index.html): download or clone the repository and open it in a browser.
+- [Interactive HTML brief](https://mahmoud-qwaider.github.io/CampaignIQ/) (live on GitHub Pages; source: [docs/index.html](docs/index.html))
 - [Executive Brief (PDF)](reports/CampaignIQ%20Executive%20Brief.pdf)
 - [CampaignIQ (PDF)](reports/CampaignIQ.pdf)
 - [Decision Brief (Markdown)](reports/M7.4%20-%20Decision%20Brief.md)

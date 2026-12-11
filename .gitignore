@@ -1,0 +1,12 @@
+.venv/
+bank+marketing/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+CampaignIQ_LEARNING_STATE.md
+CampaignIQ_MASTER_PLAN.md
+.gitignore_dir_backup/
